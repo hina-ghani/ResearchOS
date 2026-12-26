@@ -1,0 +1,955 @@
+[
+ {
+  "id": 1,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "How many politicians' short claims were gathered, and over what length of time?",
+  "paper": "fake-news-detection/P17-2067.pdf",
+  "answers": [
+   "We collected a decade-long, 12.8K manually labeled short statements",
+   "which includes 12,836 short statements labeled for truthfulness",
+   "The LIAR dataset includes 12.8K human labeled short statements"
+  ]
+ },
+ {
+  "id": 2,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Why is it a problem to train a lie detector on made-up reviews and then use it on real ones?",
+  "paper": "fake-news-detection/P17-2067.pdf",
+  "answers": [
+   "When testing on real-world review datasets, the results could be suboptimal",
+   "there is a mismatch between training and testing",
+   "the positive training data are collected from a simulated environment"
+  ]
+ },
+ {
+  "id": 3,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Does knowing who said something help decide whether a statement is true?",
+  "paper": "fake-news-detection/P17-2067.pdf",
+  "answers": [
+   "when combining meta-data with text, significant improvements can be achieved",
+   "this hybrid approach can improve a text-only deep learning model",
+   "When considering all meta-data and text, the model achieved the best result",
+   "this approach improves the performance of a strong text-only convolutional"
+  ]
+ },
+ {
+  "id": 4,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Why did the recurrent network do badly on short political statements?",
+  "paper": "fake-news-detection/P17-2067.pdf",
+  "answers": [
+   "Due to overfitting, the Bi-LSTMs did not perform well"
+  ]
+ },
+ {
+  "id": 5,
+  "split": "dev",
+  "wording": "exact",
+  "question": "Which six fine-grained truthfulness labels does LIAR use?",
+  "paper": "fake-news-detection/P17-2067.pdf",
+  "answers": [
+   "We consider six fine-grained labels for the truthfulness ratings"
+  ]
+ },
+ {
+  "id": 6,
+  "split": "test",
+  "wording": "exact",
+  "question": "What was the Cohen's kappa agreement rate in LIAR?",
+  "paper": "fake-news-detection/P17-2067.pdf",
+  "answers": [
+   "The agreement rate measured by Cohens kappa was 0.82"
+  ]
+ },
+ {
+  "id": 7,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which toolkit was used for logistic regression and SVM in the LIAR experiments?",
+  "paper": "fake-news-detection/P17-2067.pdf",
+  "answers": [
+   "we used the LIBSHORTTEXT toolkit"
+  ]
+ },
+ {
+  "id": 8,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "How did the researchers get ordinary people to write invented news stories?",
+  "paper": "fake-news-detection/C18-1287.pdf",
+  "answers": [
+   "we made use of crowdsourcing via Amazon Mechanical Turk",
+   "asked workers to generate a fake version of a given news"
+  ]
+ },
+ {
+  "id": 9,
+  "split": "test",
+  "wording": "everyday",
+  "question": "How were gossip stories about famous people checked for truth?",
+  "paper": "fake-news-detection/C18-1287.pdf",
+  "answers": [
+   "the claims made in the article were evaluated using gossip-checking sites"
+  ]
+ },
+ {
+  "id": 10,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Why is it a bad idea to use joke news websites as examples of fake news?",
+  "paper": "fake-news-detection/C18-1287.pdf",
+  "answers": [
+   "using satirical content as a source for fake content can bring underlying confounding factors",
+   "which also have confounds such as humor or irony"
+  ]
+ },
+ {
+  "id": 11,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Does a detector trained on one kind of news still work on another kind?",
+  "paper": "fake-news-detection/C18-1287.pdf",
+  "answers": [
+   "there is a significant loss in accuracy as compared to the within-domain results",
+   "the performance using all features dropped from 0.74 and 0.76 to 0.50 and 0.64",
+   "the readability feature set classifier of the Celebrity data yielded an accuracy of 0.65",
+   "these findings hint at the important role of domain in the fake news detection"
+  ]
+ },
+ {
+  "id": 12,
+  "split": "dev",
+  "wording": "exact",
+  "question": "How many articles are in the Celebrity dataset?",
+  "paper": "fake-news-detection/C18-1287.pdf",
+  "answers": [
+   "we collected a total of 500 news articles"
+  ]
+ },
+ {
+  "id": 13,
+  "split": "test",
+  "wording": "exact",
+  "question": "What are LIWC features used for?",
+  "paper": "fake-news-detection/C18-1287.pdf",
+  "answers": [
+   "We use the LIWC lexicon to extract the proportions of words",
+   "we cluster the single LIWC categories into the following feature sets",
+   "LIWC is based on large lexicons of word categories"
+  ]
+ },
+ {
+  "id": 14,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which classifier and cross-validation setting were used on FakeNewsAMT and Celebrity?",
+  "paper": "fake-news-detection/C18-1287.pdf",
+  "answers": [
+   "We use a linear SVM classifier and conduct our evaluations using five-fold"
+  ]
+ },
+ {
+  "id": 15,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "Can the way an article is written reveal whether it is false?",
+  "paper": "fake-news-detection/P18-1022.pdf",
+  "answers": [
+   "style-based fake news detection does not work",
+   "style-based fake news classification simply does not work in general"
+  ]
+ },
+ {
+  "id": 16,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Do extreme left and extreme right outlets write alike?",
+  "paper": "fake-news-detection/P18-1022.pdf",
+  "answers": [
+   "left-wing and right-wing news share significantly more stylistic similarities",
+   "the hyperpartisan left and the hyperpartisan right have more in common in terms of writing style",
+   "the writing styles of news of the two opposing orientations are in fact very similar",
+   "the writing style of the hyperpartisan left and right are more similar to one another"
+  ]
+ },
+ {
+  "id": 17,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Why should humorous articles not be blocked by a fake news filter?",
+  "paper": "fake-news-detection/P18-1022.pdf",
+  "answers": [
+   "satire should never be filtered, but be discriminated from other fakes",
+   "ensuring that humor will not be outcast by fake news detection technology",
+   "so as to prevent other fake news detection technology from falsely filtering it"
+  ]
+ },
+ {
+  "id": 18,
+  "split": "test",
+  "wording": "everyday",
+  "question": "What are the weaknesses of a collection that only covers a few days of American election news?",
+  "paper": "fake-news-detection/P18-1022.pdf",
+  "answers": [
+   "the corpus is restricted to the given temporal period and biased toward the US culture"
+  ]
+ },
+ {
+  "id": 19,
+  "split": "dev",
+  "wording": "exact",
+  "question": "How many articles are in the BuzzFeed-Webis Fake News Corpus?",
+  "paper": "fake-news-detection/P18-1022.pdf",
+  "answers": [
+   "A corpus of 1,627 articles from 9 political publishers",
+   "we were able to recover only 1,627 articles"
+  ]
+ },
+ {
+  "id": 20,
+  "split": "test",
+  "wording": "exact",
+  "question": "What does the rating \"mixture of true and false\" mean?",
+  "paper": "fake-news-detection/P18-1022.pdf",
+  "answers": [
+   "Some elements of the information are factually accurate, but some elements or claims are not"
+  ]
+ },
+ {
+  "id": 21,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which random forest implementation is used with default settings?",
+  "paper": "fake-news-detection/P18-1022.pdf",
+  "answers": [
+   "we use WEKA’s random forest implementation with default settings"
+  ]
+ },
+ {
+  "id": 22,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "Why do people who invent stories tie them to popular events?",
+  "paper": "fake-news-detection/2022.acl-long.311.pdf",
+  "answers": [
+   "fake news is often designed to ride the wave of popular events",
+   "a fake news creator would carefully design how to improve the post’s visibility"
+  ]
+ },
+ {
+  "id": 23,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Does looking at what else is in the news that day help spot false posts?",
+  "paper": "fake-news-detection/2022.acl-long.311.pdf",
+  "answers": [
+   "all six base models see an performance improvement",
+   "the NEP can efficiently improve the performance of basic fake news detectors",
+   "Experiments on offline and online data show the effectiveness of NEP"
+  ]
+ },
+ {
+  "id": 24,
+  "split": "test",
+  "wording": "everyday",
+  "question": "How rare are false posts in a real-life monitoring system?",
+  "paper": "fake-news-detection/2022.acl-long.311.pdf",
+  "answers": [
+   "this real-world set is highly skewed (30,977 real vs. 309 fake"
+  ]
+ },
+ {
+  "id": 25,
+  "split": "dev",
+  "wording": "exact",
+  "question": "What is MACROENV?",
+  "paper": "fake-news-detection/2022.acl-long.311.pdf",
+  "answers": [
+   "MACROENV is the set of news items in E released within T days",
+   "the time-constrained environment MACROENV provides a macro perspective",
+   "we name the whole set of recent news items the macro news environment"
+  ]
+ },
+ {
+  "id": 26,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which news outlets supply headlines for the English news environment?",
+  "paper": "fake-news-detection/2022.acl-long.311.pdf",
+  "answers": [
+   "We use news headlines (plus short descriptions if any) from Huffington Post, NPR, and Daily Mail"
+  ]
+ },
+ {
+  "id": 27,
+  "split": "test",
+  "wording": "exact",
+  "question": "How many verified Weibo posts are in the Chinese dataset?",
+  "paper": "fake-news-detection/2022.acl-long.311.pdf",
+  "answers": [
+   "The final set contains 39,066 verified posts on Weibo"
+  ]
+ },
+ {
+  "id": 28,
+  "split": "test",
+  "wording": "exact",
+  "question": "What value of T gives the highest accuracy for NEP?",
+  "paper": "fake-news-detection/2022.acl-long.311.pdf",
+  "answers": [
+   "We find the highest accuracy when T = 3"
+  ]
+ },
+ {
+  "id": 29,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "Why can't detectors trained on computer-written lies catch the ones people write?",
+  "paper": "fake-news-detection/2023.acl-long.815.pdf",
+  "answers": [
+   "What limits the successful transfer between them is the sizable gap between machine-generated fake news and human-authored ones",
+   "their results are not readily applicable to effective detection of human-written disinformation"
+  ]
+ },
+ {
+  "id": 30,
+  "split": "test",
+  "wording": "everyday",
+  "question": "What persuasion tricks are added to make the invented articles more realistic?",
+  "paper": "fake-news-detection/2023.acl-long.815.pdf",
+  "answers": [
+   "incorporating propaganda techniques, such as appeal to authority and loaded language",
+   "we automate two commonly used propaganda techniques, appeal to authority and loaded language",
+   "30% use appeal to authority, another 30% include loaded language"
+  ]
+ },
+ {
+  "id": 31,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Can the article generator write in languages besides English?",
+  "paper": "fake-news-detection/2023.acl-long.815.pdf",
+  "answers": [
+   "our approach is limited to generating English-only news articles",
+   "we plan to extend our approach to other languages"
+  ]
+ },
+ {
+  "id": 32,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Why did the authors keep their text generator private?",
+  "paper": "fake-news-detection/2023.acl-long.815.pdf",
+  "answers": [
+   "we decided to release the codebase for only the detectors used in the experiments",
+   "the possibility of using the generator to produce fake news for political gain"
+  ]
+ },
+ {
+  "id": 33,
+  "split": "dev",
+  "wording": "exact",
+  "question": "What does the MAUVE metric measure?",
+  "paper": "fake-news-detection/2023.acl-long.815.pdf",
+  "answers": [
+   "computes the similarity between two text distributions",
+   "using the MAUVE metric"
+  ]
+ },
+ {
+  "id": 34,
+  "split": "test",
+  "wording": "exact",
+  "question": "How many examples are in PROPANEWS?",
+  "paper": "fake-news-detection/2023.acl-long.815.pdf",
+  "answers": [
+   "we create a new training dataset, PROPANEWS, with 2,256 examples",
+   "The PROPANEWS dataset consists of 2,256 distinct articles"
+  ]
+ },
+ {
+  "id": 35,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which four detectors are tested on PROPANEWS?",
+  "paper": "fake-news-detection/2023.acl-long.815.pdf",
+  "answers": [
+   "We experiment on four detectors, including HDSF"
+  ]
+ },
+ {
+  "id": 36,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "How long does it take to find the closest pair among ten thousand sentences?",
+  "paper": "research-assistants/D19-1410.pdf",
+  "answers": [
+   "Finding the most similar pair in a collection of 10,000 sentences requires about 50 million",
+   "This reduces the effort for finding the most similar pair from 65 hours"
+  ]
+ },
+ {
+  "id": 37,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Why not use ordinary BERT directly to group similar sentences?",
+  "paper": "research-assistants/D19-1410.pdf",
+  "answers": [
+   "The construction of BERT makes it unsuitable for semantic similarity search",
+   "which causes a massive computational overhead",
+   "return sentence embeddings that are infeasible to be used with cosine-similarity"
+  ]
+ },
+ {
+  "id": 38,
+  "split": "test",
+  "wording": "everyday",
+  "question": "What happens when the sentence model meets arguments on a subject it was not trained on?",
+  "paper": "research-assistants/D19-1410.pdf",
+  "answers": [
+   "in the cross-topic evaluation, we observe a performance drop of SBERT"
+  ]
+ },
+ {
+  "id": 39,
+  "split": "dev",
+  "wording": "exact",
+  "question": "Which pooling strategy is the default in SBERT?",
+  "paper": "research-assistants/D19-1410.pdf",
+  "answers": [
+   "The default configuration is MEAN",
+   "Our default pooling strategy is MEAN"
+  ]
+ },
+ {
+  "id": 40,
+  "split": "test",
+  "wording": "exact",
+  "question": "How many sentence pairs are in SNLI?",
+  "paper": "research-assistants/D19-1410.pdf",
+  "answers": [
+   "The SNLI is a collection of 570,000 sentence pairs"
+  ]
+ },
+ {
+  "id": 41,
+  "split": "test",
+  "wording": "exact",
+  "question": "What batch size and optimizer are used to fine-tune SBERT?",
+  "paper": "research-assistants/D19-1410.pdf",
+  "answers": [
+   "We used a batch-size of 16, Adam optimizer"
+  ]
+ },
+ {
+  "id": 42,
+  "split": "test",
+  "wording": "exact",
+  "question": "Why is Pearson correlation avoided for STS?",
+  "paper": "research-assistants/D19-1410.pdf",
+  "answers": [
+   "Pearson correlation is badly suited for STS",
+   "Pearson correlation has some serious"
+  ]
+ },
+ {
+  "id": 43,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "How long did it take to build the science language model from nothing?",
+  "paper": "research-assistants/D19-1371.pdf",
+  "answers": [
+   "Training the SCIVOCAB models from scratch on our corpus takes 1 week"
+  ]
+ },
+ {
+  "id": 44,
+  "split": "test",
+  "wording": "everyday",
+  "question": "What kind of text was the science language model trained on?",
+  "paper": "research-assistants/D19-1371.pdf",
+  "answers": [
+   "We train SCIBERT on a random sample of 1.14M papers",
+   "18% papers from the computer science domain and 82%",
+   "unsupervised pretraining on a large multi-domain corpus of scientific publications",
+   "We use the full text of the papers, not just the abstracts"
+  ]
+ },
+ {
+  "id": 45,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Is having its own word list what makes the science model better?",
+  "paper": "research-assistants/D19-1371.pdf",
+  "answers": [
+   "SCIBERT benefits most from the scientific corpus pretraining",
+   "we observe +0.60 F1 when using SCIVOCAB"
+  ]
+ },
+ {
+  "id": 46,
+  "split": "dev",
+  "wording": "exact",
+  "question": "What is the token overlap between BASEVOCAB and SCIVOCAB?",
+  "paper": "research-assistants/D19-1371.pdf",
+  "answers": [
+   "token overlap between BASEVOCAB and SCIVOCAB is 42%"
+  ]
+ },
+ {
+  "id": 47,
+  "split": "test",
+  "wording": "exact",
+  "question": "What TPU hardware was used to pretrain SciBERT?",
+  "paper": "research-assistants/D19-1371.pdf",
+  "answers": [
+   "We use a single TPU v3 with 8 cores"
+  ]
+ },
+ {
+  "id": 48,
+  "split": "test",
+  "wording": "exact",
+  "question": "What does PICO stand for?",
+  "paper": "research-assistants/D19-1371.pdf",
+  "answers": [
+   "the model extracts spans describing the Participants, Interventions, Comparisons, and Outcomes"
+  ]
+ },
+ {
+  "id": 49,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which library splits sentences in the SciBERT corpus?",
+  "paper": "research-assistants/D19-1371.pdf",
+  "answers": [
+   "We split sentences using ScispaCy"
+  ]
+ },
+ {
+  "id": 50,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "Do machines pull facts out of papers as well as people do?",
+  "paper": "research-assistants/D18-1360.pdf",
+  "answers": [
+   "We still observe a large gap between human-level performance and a machine learning system",
+   "We still observe a large gap between the performance of our model and human performance"
+  ]
+ },
+ {
+  "id": 51,
+  "split": "test",
+  "wording": "everyday",
+  "question": "How many abstracts did experts mark up by hand, and where did they come from?",
+  "paper": "research-assistants/D18-1360.pdf",
+  "answers": [
+   "coreference clusters for 500 scientific abstracts",
+   "These abstracts are taken from 12 AI conference/workshop proceedings"
+  ]
+ },
+ {
+  "id": 52,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Why does it help to learn several extraction jobs at the same time?",
+  "paper": "research-assistants/D18-1360.pdf",
+  "answers": [
+   "The multi-task setup reduces cascading errors between tasks",
+   "performance improves with each added task in the objective",
+   "our multi-task setup effectively improves performance across all tasks",
+   "sentence-level tasks can benefit from information propagated from coreference resolution"
+  ]
+ },
+ {
+  "id": 53,
+  "split": "dev",
+  "wording": "exact",
+  "question": "What are the relation types in SCIERC?",
+  "paper": "research-assistants/D18-1360.pdf",
+  "answers": [
+   "seven relation types (Compare, Part-of"
+  ]
+ },
+ {
+  "id": 54,
+  "split": "test",
+  "wording": "exact",
+  "question": "What are the kappa scores for entity, relation and coreference annotation?",
+  "paper": "research-assistants/D18-1360.pdf",
+  "answers": [
+   "The kappa score for annotating entities is 76.9%"
+  ]
+ },
+ {
+  "id": 55,
+  "split": "test",
+  "wording": "exact",
+  "question": "How many abstracts were used to build the knowledge graph?",
+  "paper": "research-assistants/D18-1360.pdf",
+  "answers": [
+   "The corpus includes all abstracts (110k in total)",
+   "using the Semantic Scholar Corpus (110k abstracts in total)"
+  ]
+ },
+ {
+  "id": 56,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which annotation interface was used for SCIERC?",
+  "paper": "research-assistants/D18-1360.pdf",
+  "answers": [
+   "using the BRAT interface"
+  ]
+ },
+ {
+  "id": 57,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "Why are newspaper stories a poor choice for teaching a system to condense long texts?",
+  "paper": "research-assistants/N18-2097.pdf",
+  "answers": [
+   "news articles are relatively short and not suitable for the task of long-from document summarization"
+  ]
+ },
+ {
+  "id": 58,
+  "split": "test",
+  "wording": "everyday",
+  "question": "How does the system stop repeating itself when it writes a long summary?",
+  "paper": "research-assistants/N18-2097.pdf",
+  "answers": [
+   "we track attention coverage to avoid repeatedly attending to the same steps",
+   "This is done with a coverage vector"
+  ]
+ },
+ {
+  "id": 59,
+  "split": "test",
+  "wording": "everyday",
+  "question": "What can automatic scoring of summaries miss?",
+  "paper": "research-assistants/N18-2097.pdf",
+  "answers": [
+   "nuances in the coherence or coverage of the summaries are not captured with it"
+  ]
+ },
+ {
+  "id": 60,
+  "split": "dev",
+  "wording": "exact",
+  "question": "What beam size was used at decoding time?",
+  "paper": "research-assistants/N18-2097.pdf",
+  "answers": [
+   "We used beam search at decoding time with beam size of 4"
+  ]
+ },
+ {
+  "id": 61,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which datasets are introduced from arXiv and PubMed?",
+  "paper": "research-assistants/N18-2097.pdf",
+  "answers": [
+   "We introduce two datasets collected from scientific repositories, arXiv.org and PubMed.com"
+  ]
+ },
+ {
+  "id": 62,
+  "split": "test",
+  "wording": "exact",
+  "question": "How many points higher is the ROUGE-1 score than PntrGen-Seq2Seq?",
+  "paper": "research-assistants/N18-2097.pdf",
+  "answers": [
+   "our ROUGE-1 score is respectively about 4 and 3 points higher"
+  ]
+ },
+ {
+  "id": 63,
+  "split": "test",
+  "wording": "exact",
+  "question": "What vocabulary size does the discourse-aware summarization model use?",
+  "paper": "research-assistants/N18-2097.pdf",
+  "answers": [
+   "The vocabulary size is constrained to 50,000"
+  ]
+ },
+ {
+  "id": 64,
+  "split": "dev",
+  "wording": "everyday",
+  "question": "Had the question writers read the whole paper?",
+  "paper": "research-assistants/2021.naacl-main.365.pdf",
+  "answers": [
+   "Each question is written by an NLP practitioner who read only the title and abstract",
+   "Annotators were displayed only the title and abstracts of relevant papers"
+  ]
+ },
+ {
+  "id": 65,
+  "split": "test",
+  "wording": "everyday",
+  "question": "How much were the people paid to write and answer questions?",
+  "paper": "research-assistants/2021.naacl-main.365.pdf",
+  "answers": [
+   "were paid US$25 per hour on average"
+  ]
+ },
+ {
+  "id": 66,
+  "split": "test",
+  "wording": "everyday",
+  "question": "Would a system trained on these questions work for papers that are not in English?",
+  "paper": "research-assistants/2021.naacl-main.365.pdf",
+  "answers": [
+   "QASPER is almost entirely an English-language dataset"
+  ]
+ },
+ {
+  "id": 67,
+  "split": "test",
+  "wording": "everyday",
+  "question": "How far behind people are computers at answering questions about papers?",
+  "paper": "research-assistants/2021.naacl-main.365.pdf",
+  "answers": [
+   "underperforming humans by at least 27",
+   "there still remains a large gap to human performance"
+  ]
+ },
+ {
+  "id": 68,
+  "split": "dev",
+  "wording": "exact",
+  "question": "How many questions and papers are in QASPER?",
+  "paper": "research-assistants/2021.naacl-main.365.pdf",
+  "answers": [
+   "a dataset of 5,049 questions over 1,585 Natural Language Processing papers"
+  ]
+ },
+ {
+  "id": 69,
+  "split": "test",
+  "wording": "exact",
+  "question": "What percentage of answers have multi-paragraph evidence?",
+  "paper": "research-assistants/2021.naacl-main.365.pdf",
+  "answers": [
+   "55.5% of the answers have multi-paragraph evidence"
+  ]
+ },
+ {
+  "id": 70,
+  "split": "test",
+  "wording": "exact",
+  "question": "Which GPU was used for the QASPER experiments?",
+  "paper": "research-assistants/2021.naacl-main.365.pdf",
+  "answers": [
+   "We run our experiments on a single RTX 8000 GPU"
+  ]
+ },
+ {
+  "id": 71,
+  "split": "test",
+  "wording": "exact",
+  "question": "What is the agreement on answerability of questions in QASPER?",
+  "paper": "research-assistants/2021.naacl-main.365.pdf",
+  "answers": [
+   "there is a high level of agreement (90%) regarding answerability"
+  ]
+ },
+ {
+  "id": 72,
+  "split": "dev",
+  "wording": "not in the papers",
+  "question": "What is the best way to detect deepfake videos?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 73,
+  "split": "dev",
+  "wording": "not in the papers",
+  "question": "How many parameters does GPT-4 have?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 74,
+  "split": "dev",
+  "wording": "not in the papers",
+  "question": "What were the effects of fake news on vaccine uptake?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 75,
+  "split": "dev",
+  "wording": "not in the papers",
+  "question": "Which vector database is fastest for one million documents?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 76,
+  "split": "dev",
+  "wording": "not in the papers",
+  "question": "How do teachers use AI to grade essays?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 77,
+  "split": "dev",
+  "wording": "not in the papers",
+  "question": "What is the word error rate on LibriSpeech?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 78,
+  "split": "dev",
+  "wording": "not in the papers",
+  "question": "Which countries have laws against fake news?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 79,
+  "split": "dev",
+  "wording": "not in the papers",
+  "question": "Who won the 2022 football World Cup?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 80,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How accurate is fake news detection in Urdu?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 81,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How do you fine-tune a model with LoRA?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 82,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "What is the carbon footprint of training BERT?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 83,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How does retrieval-augmented generation reduce hallucination?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 84,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How are edited images used in false news posts?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 85,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "What does the paper say about misinformation on TikTok?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 86,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How can blockchain stop fake news?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 87,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "What System Usability Scale score did the tool get?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 88,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How much does the GROBID parser cost?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 89,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "What BLEU score did the translation model reach?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 90,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "What is the average age of people who share fake news?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 91,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How well do the models detect hate speech?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 92,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How does ChatGPT perform on the LIAR dataset?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 93,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "What is the recommended dose of ibuprofen for adults?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 94,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How do I bake sourdough bread?",
+  "paper": null,
+  "answers": []
+ },
+ {
+  "id": 95,
+  "split": "test",
+  "wording": "not in the papers",
+  "question": "How many students took part in the usability study?",
+  "paper": null,
+  "answers": []
+ }
+]

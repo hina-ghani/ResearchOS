@@ -1,0 +1,46 @@
+{
+ "benchmark": "QASPER test",
+ "papers": 416,
+ "questions": 1164,
+ "meaning_model": "snowflake-arctic-embed-xs",
+ "right passage in the first five (%)": {
+  "keyword": 64.8,
+  "meaning": 73.2,
+  "hybrid": 74.7,
+  "best": 75.8
+ },
+ "right passage first (%)": {
+  "keyword": 26.7,
+  "meaning": 37.0,
+  "hybrid": 36.1,
+  "best": 38.1
+ },
+ "gain over keyword search": {
+  "points": 11.0,
+  "from": 8.6,
+  "to": 13.4
+ },
+ "Precision@5 (%)": {
+  "keyword": 20.3,
+  "meaning": 24.7,
+  "hybrid": 24.7,
+  "best": 26.0,
+  "highest possible": 63.6
+ },
+ "mean reciprocal rank (%)": {
+  "keyword": 40.3,
+  "meaning": 50.4,
+  "hybrid": 50.7,
+  "best": 52.4
+ },
+ "right passages per question": {
+  "middle value": 3.0,
+  "one or two (%)": 38.1,
+  "none (%)": 0.0
+ },
+ "said there is no clear answer (%)": {
+  "answer is in the paper": 9.1,
+  "answer is not in the paper": 27.8
+ },
+ "questions without an answer": 79
+}

@@ -1,0 +1,8 @@
+# Private or created by the app: never goes to GitHub
+.env
+data/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

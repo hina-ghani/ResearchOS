@@ -1,0 +1,13 @@
+# Exact versions, so the app you install next month is the app that was tested.
+fastapi==0.168.5
+uvicorn==0.55.0
+python-multipart==0.0.36
+pypdfium2==5.15.2
+pillow==13.0.0
+numpy==2.5.3
+onnxruntime==1.29.0; sys_platform != "darwin" or platform_machine != "x86_64"
+onnxruntime==1.23.2; sys_platform == "darwin" and platform_machine == "x86_64"  # the last one for Macs with an Intel chip
+tokenizers==0.23.3
+argon2-cffi==25.1.0
+httpx==0.29.0
+pytest==9.1.1

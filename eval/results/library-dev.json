@@ -1,0 +1,65 @@
+{
+ "questions": 20,
+ "all": {
+  "keyword": {
+   "right passage in the first five (%)": 60.0,
+   "right passage first (%)": 30.0
+  },
+  "meaning": {
+   "right passage in the first five (%)": 60.0,
+   "right passage first (%)": 40.0
+  },
+  "hybrid": {
+   "right passage in the first five (%)": 60.0,
+   "right passage first (%)": 35.0
+  },
+  "best": {
+   "right passage in the first five (%)": 75.0,
+   "right passage first (%)": 60.0
+  }
+ },
+ "everyday words": {
+  "keyword": {
+   "right passage in the first five (%)": 40.0,
+   "right passage first (%)": 0.0
+  },
+  "meaning": {
+   "right passage in the first five (%)": 30.0,
+   "right passage first (%)": 10.0
+  },
+  "hybrid": {
+   "right passage in the first five (%)": 40.0,
+   "right passage first (%)": 0.0
+  },
+  "best": {
+   "right passage in the first five (%)": 50.0,
+   "right passage first (%)": 30.0
+  }
+ },
+ "the paper's words": {
+  "keyword": {
+   "right passage in the first five (%)": 80.0,
+   "right passage first (%)": 60.0
+  },
+  "meaning": {
+   "right passage in the first five (%)": 90.0,
+   "right passage first (%)": 70.0
+  },
+  "hybrid": {
+   "right passage in the first five (%)": 80.0,
+   "right passage first (%)": 70.0
+  },
+  "best": {
+   "right passage in the first five (%)": 100.0,
+   "right passage first (%)": 90.0
+  }
+ },
+ "said there is no clear answer (%)": {
+  "answer is in the papers": 20.0,
+  "answer is not in the papers": 75.0
+ },
+ "not refused": [
+  "What were the effects of fake news on vaccine uptake?",
+  "Which countries have laws against fake news?"
+ ]
+}

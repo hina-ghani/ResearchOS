@@ -1,0 +1,28 @@
+{
+ "benchmark": "QASPER dev",
+ "papers": 60,
+ "questions": 172,
+ "meaning_model": "all-MiniLM-L6-v2 (old)",
+ "right passage in the first five (%)": {
+  "keyword": 61.6,
+  "meaning": 59.3,
+  "hybrid": 68.0,
+  "best": 72.7
+ },
+ "right passage first (%)": {
+  "keyword": 25.6,
+  "meaning": 25.6,
+  "hybrid": 32.6,
+  "best": 36.0
+ },
+ "gain over keyword search": {
+  "points": 11.0,
+  "from": 4.7,
+  "to": 17.4
+ },
+ "said there is no clear answer (%)": {
+  "answer is in the paper": 6.4,
+  "answer is not in the paper": 25.0
+ },
+ "questions without an answer": 12
+}

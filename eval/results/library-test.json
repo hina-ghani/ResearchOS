@@ -1,0 +1,67 @@
+{
+ "questions": 51,
+ "all": {
+  "keyword": {
+   "right passage in the first five (%)": 70.6,
+   "right passage first (%)": 49.0
+  },
+  "meaning": {
+   "right passage in the first five (%)": 70.6,
+   "right passage first (%)": 41.2
+  },
+  "hybrid": {
+   "right passage in the first five (%)": 72.5,
+   "right passage first (%)": 52.9
+  },
+  "best": {
+   "right passage in the first five (%)": 74.5,
+   "right passage first (%)": 58.8
+  }
+ },
+ "everyday words": {
+  "keyword": {
+   "right passage in the first five (%)": 44.0,
+   "right passage first (%)": 32.0
+  },
+  "meaning": {
+   "right passage in the first five (%)": 60.0,
+   "right passage first (%)": 16.0
+  },
+  "hybrid": {
+   "right passage in the first five (%)": 56.0,
+   "right passage first (%)": 32.0
+  },
+  "best": {
+   "right passage in the first five (%)": 60.0,
+   "right passage first (%)": 36.0
+  }
+ },
+ "the paper's words": {
+  "keyword": {
+   "right passage in the first five (%)": 96.2,
+   "right passage first (%)": 65.4
+  },
+  "meaning": {
+   "right passage in the first five (%)": 80.8,
+   "right passage first (%)": 65.4
+  },
+  "hybrid": {
+   "right passage in the first five (%)": 88.5,
+   "right passage first (%)": 73.1
+  },
+  "best": {
+   "right passage in the first five (%)": 88.5,
+   "right passage first (%)": 80.8
+  }
+ },
+ "said there is no clear answer (%)": {
+  "answer is in the papers": 9.8,
+  "answer is not in the papers": 75.0
+ },
+ "not refused": [
+  "What is the carbon footprint of training BERT?",
+  "How are edited images used in false news posts?",
+  "What is the average age of people who share fake news?",
+  "How well do the models detect hate speech?"
+ ]
+}
